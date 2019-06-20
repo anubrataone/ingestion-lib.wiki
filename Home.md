@@ -16,7 +16,7 @@ Welcome to the ingestion-lib wiki!
 
 <var jsonPath="">
 
-<field name="" value= var value/>
+<field name="" primary-key=true value= var value/>
  
 <field name="" jsonPath=""/> <-- value of the json path is field value, which can be primitive or json node, based on json path expression
 
@@ -38,7 +38,7 @@ Welcome to the ingestion-lib wiki!
 
 
 <blueprint name=<bp name> loadExisting= true/false jsonPath= expression>
-<field> name=""   </field>
+<field> name="" primary-key=true value=""  </field>
 
 </blueprint>
 
